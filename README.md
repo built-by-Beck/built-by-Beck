@@ -55,7 +55,9 @@ As a one-man brand (**Beck-Publishing**), I create and release projects across b
 - 🪙 [@errorcoinz](https://x.com/errorcoinz) – *Rich Off Error Coins*  
 - 📘 [facebook.com/finderrorcoins](https://facebook.com/finderrorcoins)  
 - 🔗 [LinkedIn – David Randall Beck](https://www.linkedin.com/in/davidrandallbeck/)  
-- 📧 davidbeck@richofferrorcoins.com  
+- 📧 davidbeck@richofferrorcoins.com
+- 🪙 https://valuablecoinlist.com
+- 
 
 
 ⭐ *If you landed here because you’re hiring: I’m versatile, fast-learning, and I build solutions that actually work in the real world. Let’s talk.*
