@@ -1,63 +1,62 @@
-# print(Hello World!) 
+# Hi, I'm David Beck 👋
 
-```markdown
-👨‍💻 > whoami: built_by_Beck  (government name: David Beck)
-```
+**built_by_Beck** · Life Safety Technician by day, self-taught software developer the rest of the time.
 
+I work in hospital life safety, and a lot of my software started there: I'd hit a slow, paper-heavy task at work, write a script to fix it, and keep building until it was a real product. I run everything under **Beck-Publishing**: web apps, websites, a VPN service and a published novel.
 
-💻 **Life Safety Technician by day. Developer, creator, and problem-solver by night.**  
-From hospitals to hosting, fire extinguishers to full-stack apps—I build tools that solve real problems and I make them look good while doing it.
-
-I believe that almost any challenge can be solved with the right application of technology. I approach every problem with determination, creativity, and precision. I don’t shy away from difficult tasks—in fact, I thrive on them. With the combination of my own skills and the power of AI, I am not just capable; I am a force to be reckoned with.
----
-
-## 🚀 What I Do
-- 🛡️ **YouCantSeeMeVPN** – building a privacy-first VPN service (WireGuard + Firebase + Stripe).  
-- 🪙 **Rich Off Error Coins** – AI-powered numismatics: identify, verify, and profit from rare coin errors.  
-- 🔥 **Fire Extinguisher Tracker** – mobile + web apps to simplify hospital safety compliance.  
-- 🗺️ **Hospital Navigation App** – indoor turn-by-turn guidance for patients and staff.  
-- 🎲 **Side Projects** – too many to list, but just know, I'm always available for hire (for the right price of course)
+- 🔧 **Build:** full-stack web apps (React, TypeScript, Next.js, Firebase), Python automation and tooling
+- 🌐 **Run:** my own sites end to end: hosting, DNS, CI/CD deploys, SEO and content
+- 🤖 **Work with AI:** I use AI coding agents every day and built my own Plan → Build → Review → Document workflow for them. I also do AI response evaluation work.
 
 ---
 
-## 🛠️ Tech Toolbox
+## ⭐ Featured projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| **[Extinguisher Tracker 3](https://github.com/built-by-Beck/extinguishertracker-alignerr)** · [live](https://extinguisher-tracker-3.web.app) | Multi-tenant SaaS for NFPA 10 fire extinguisher inspections: barcode/QR scanning, offline mode, compliance dashboard and role-based teams. It started as a script for my own monthly inspections. | React · TypeScript · Firebase · Stripe |
+| **[Duplicate Work Order Finder](https://github.com/built-by-Beck/duplicate-work-order-finder)** | Upload work orders in PDF, Word, Excel, CSV or HTML and it flags likely duplicates using fuzzy matching and building-alias recognition. | React · JavaScript |
+| **[beck-publishing.com](https://github.com/built-by-Beck/beck-publishing.com)** · [live](https://beck-publishing.com) | My business website. Static Next.js export; GitHub Actions builds and deploys every push to `main` and creates preview sites for pull requests. | Next.js · TypeScript · Tailwind · GitHub Actions |
+| **[Die Cast List](https://github.com/built-by-Beck/die-cast-list)** | Hot Wheels collection tracker with a shared release catalog and a private checklist for each member. | React · TypeScript · Firebase · Stripe · Gemini |
+| **[YouCantSeeMeVPN](https://github.com/built-by-Beck/ycsmvpn)** | WireGuard-based VPN service: FastAPI backend, Next.js dashboard and server infrastructure. | Python · FastAPI · Next.js · WireGuard |
+| **[ASCII Camera](https://github.com/built-by-Beck/ascii_cam)** | Turns a live webcam feed into ASCII art in real time. | Python · OpenCV · Tkinter |
+
+---
+
+## 🛠️ Toolbox
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
-- **Languages:** Python, JavaScript/TypeScript, C++, Dart/Flutter, HTML/CSS, Bash  
-- **Frameworks:** Flask, Firebase, Next.js, Flutter, Streamlit  
-- **DevOps:** Linux (Ubuntu), GitHub Actions, VPS (Hostinger/Vultr), Docker basics  
-- **Other:** SEO, WordPress, OpenAI Agents SDK, Hugging Face, Ansible (learning), Stripe APIs
-
----
-
-## 🎯 Goals
-- 🔐 Launch and scale **YouCantSeeMeVPN** with multi-tier subscriptions.  
-- 📚 Publish more novels under **David R. Beck** (already released *Silent Bones*).  
-- 🏥 Roll out my hospital navigation system to improve patient experience.  
-- 🪙 Train advanced AI models to detect and verify rare error coins.  
-- 💡 Keep building tools that turn problems into opportunities.
+- **Languages:** Python, JavaScript/TypeScript, HTML/CSS, Bash; learning Rust and C++
+- **Web:** React, Next.js, Flask, Tailwind, WordPress, SEO
+- **Backend & cloud:** Firebase (Auth, Firestore, Functions, Hosting), Stripe, Linux VPS hosting
+- **DevOps:** GitHub Actions CI/CD, Ubuntu servers, WireGuard, Docker basics
+- **AI:** Cursor, OpenCode, OpenAI Agents SDK, Hugging Face, local models with Ollama
 
 ---
 
-## 📫 Connect
-  Please remember I am currently the owner/operator....and only member of Beck-Publishing (The brand that holds all my work under it, such as, my book, my websites, apps, etc.) So I kindly ask you to be patient and I will create new content as soon as I can                                                                                                                                                                                                                                                                                                                                                                                                         
-## 📫 Connect
-As a one-man brand (**Beck-Publishing**), I create and release projects across books, websites, apps, and AI tools. Everything I build is driven by originality and real-world utility.  
+## 📚 Also
 
-- 🌐 [beck-publishing.com](https://beck-publishing.com)  
-- 🌐 [richofferrorcoins.com](https://richofferrorcoins.com)  
-- 🐦 [@davidbeck2022](https://x.com/davidbeck2022) – *Personal*  
-- 🪙 [@errorcoinz](https://x.com/errorcoinz) – *Rich Off Error Coins*  
-- 📘 [facebook.com/finderrorcoins](https://facebook.com/finderrorcoins)  
-- 🔗 [LinkedIn – David Randall Beck](https://www.linkedin.com/in/davidrandallbeck/)  
+- Author of the novel ***Silent Bones*** (as David R. Beck)
+- I run [richofferrorcoins.com](https://richofferrorcoins.com) and [valuablecoinlist.com](https://valuablecoinlist.com), coin collecting sites I build and maintain myself
+
+---
+
+## 📫 Get in touch
+
+I'm open to **webmaster, web developer, Python/automation and AI** roles.
+
+- 💼 [LinkedIn: David Randall Beck](https://www.linkedin.com/in/davidrandallbeck/)
+- 🌐 [beck-publishing.com](https://beck-publishing.com)
 - 📧 davidbeck@richofferrorcoins.com
-- 🪙 https://valuablecoinlist.com
-- 
-
-
-⭐ *If you landed here because you’re hiring: I’m versatile, fast-learning, and I build solutions that actually work in the real world. Let’s talk.*
